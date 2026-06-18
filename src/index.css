@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Inter Tight", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-display {
+  font-family: 'Inter Tight', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(216, 216, 210, 0.18);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(216, 216, 210, 0.3);
+}
+
+/* Selection background */
+::selection {
+  background-color: rgba(201, 199, 186, 0.25);
+  color: #D8D8D2;
+}
+
+/* Editorial line grid overlay backgrounds */
+.editorial-grid {
+  background-size: 100% 40px;
+  background-image: linear-gradient(to bottom, rgba(216, 216, 210, 0.02) 1px, transparent 1px);
+}
+

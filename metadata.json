@@ -1,0 +1,6 @@
+{
+  "name": "Solo Blvd - Zilli Construtora",
+  "description": "Ultra-premium editorial landing page for Solo Blvd residential real estate by Zilli Construtora, featuring architectural photography and cinematic layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
